@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+		<link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+		<title>Frontend Mentor | Tip calculator app</title>
+		<link rel="stylesheet" href="styles/styles.css">
+		<script src="script.js" defer></script>
+	</head>
+	<body>
+		<div class="wrapper">
+			<header class="header">
+				<figure class="header__logo">
+					<img src="images/logo.svg" alt="Logo image">
+				</figure>
+				<h1 class="sr-only">Tip calculator app</h1>
+			</header>
+			<main>
+				<div class="calculator">
+					<div class="calculator__container">
+						<div class="calculator__inner">
+							<div class="calculator__bill bill">
+								<div class="bill__items">
+									<div class="bill__item">
+										<h2 class="bill__title title">bill</h2>
+										<input type="text" placeholder="0" id="bill-amount" class="bill__input input input--bill" required />
+									</div>
+									<div class="bill__item">
+										<h2 class="bill__title title">Select Tip %</h2>
+										<div class="bill__buttons">
+											<button type="button" class="bill__button tip-button" data-percent="5">5%</button>
+											<button type="button" class="bill__button tip-button" data-percent="10">10%</button>
+											<button type="button" class="bill__button tip-button" data-percent="15">15%</button>
+											<button type="button" class="bill__button tip-button" data-percent="25">25%</button>
+											<button type="button" class="bill__button tip-button" data-percent="50">50%</button>
+											<button type="button" class="bill__button tip-button tip-button--custom" data-percent="custom">custom</button>
+										</div>
+									</div>
+									<div class="bill__item">
+										<h2 class="bill__title title">Number of People</h2>
+										<input type="text" placeholder="0" id="people-number" class="bill__input input input--person" required />
+									</div>
+								</div>
+							</div>
+							<div class="calculator__amount amount">
+								<div class="amount__results">
+									<div class="amount__result">
+										<h2 class="amount__title title title--light">
+											Tip Amount <br><span>/ person</span>
+										</h2>
+										<div class="amount__value" id="tip-amount-value-result">
+											$0.00
+										</div>
+									</div>
+									<div class="amount__result">
+										<h2 class="amount__title title title--light">
+											Total <br><span>/ person</span>
+										</h2>
+										<div class="amount__value" id="total-amount-value-result">
+											$0.00
+										</div>
+									</div>
+								</div>
+								<button type="button" class="amount__button reset-button" id="reset-btn">Reset</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</main>
+			<footer class="attribution">
+				Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+			</footer>
+		</div>
+		<div class="custom-bill" id="custom-bill">
+			<div class="custom-bill__wrapper">
+				<div class="custom-bill__body">
+					<h2 class="custom-bill__title title">Enter your custom tip %</h2>
+					<input type="text" placeholder="0" id="custom-bill-amount" class="custom-bill__input input input--bill" required />
+					<button type="button" class="custom-bill__button tip-button" id="custom-bill-button">Confirm your tip</button>
+					<button type="button" class="custom-bill__close-btn" id="custom-bill-close-btn">&times;</button>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

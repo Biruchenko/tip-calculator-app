@@ -1,0 +1,250 @@
+@import url(reset.css);
+@import url(variables.css);
+@import url(common.css);
+@import url("https://fonts.googleapis.com/css2?family=Space%20Mono:wght@700&display=swap");
+body {
+  font: var(--tx-pr-5);
+  color: var(--grey-500-color);
+  background-color: var(--grey-200-color);
+}
+
+.sr-only {
+  position: absolute;
+  width: 0.0625rem;
+  height: 0.0625rem;
+  padding: 0;
+  margin: -0.0625rem;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.wrapper {
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+.wrapper > main {
+  -webkit-box-flex: 1;
+      -ms-flex: 1 1 auto;
+          flex: 1 1 auto;
+}
+
+[class*=__container] {
+  max-width: 59.375rem;
+  margin: 0 auto;
+  padding-inline: 0.9375rem;
+}
+
+/* === Header === */
+.header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  margin-inline: auto;
+  padding-top: clamp(3.125rem, 0.638rem + 10.61vw, 10.188rem);
+  padding-bottom: clamp(2.5rem, 1.466rem + 4.41vw, 5.438rem);
+}
+.header__logo img {
+  max-width: 100%;
+}
+
+/* === Calculator === */
+.calculator__inner {
+  border-radius: 1.5625rem 1.5625rem 0 0;
+  background-color: var(--white-color);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-column-gap: clamp(1.563rem, -0.08rem + 3.42vw, 3rem);
+     -moz-column-gap: clamp(1.563rem, -0.08rem + 3.42vw, 3rem);
+          column-gap: clamp(1.563rem, -0.08rem + 3.42vw, 3rem);
+  row-gap: clamp(2rem, 1.523rem + 2.04vw, 2.5rem);
+}
+.bill__items {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 32px;
+}
+.bill__item {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 8px;
+}
+.bill__buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.1875rem, 1fr));
+  gap: 1rem;
+}
+.amount {
+  padding-block: 1.5rem;
+  padding-inline: clamp(1.5rem, 1.023rem + 2.04vw, 2rem);
+  background-color: var(--green-900-color);
+  border-radius: 0.9375rem;
+}
+.amount__results {
+  margin-bottom: 2rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 1.5rem;
+}
+.amount__result {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 0.9375rem;
+}
+.amount__value {
+  color: var(--green-400-color);
+}
+/* === Footer === */
+.attribution {
+  padding: 1.5625rem 0.9375rem 0.9375rem;
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* === Custom Bill === */
+.custom-bill {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: none;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.custom-bill__wrapper {
+  padding: 0.9375rem;
+}
+.custom-bill__body {
+  position: relative;
+  max-width: 420px;
+  border-radius: 1.5625rem;
+  padding: 20px;
+  background-color: var(--white-color);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  row-gap: 1.5625rem;
+}
+.custom-bill__button {
+  font-size: 16px;
+}
+.custom-bill__close-btn {
+  position: absolute;
+  top: -25%;
+  right: 5%;
+  color: var(--white-color);
+  font-size: 30px;
+  border: none;
+}
+
+/* === Media Queries === */
+@media (min-width: 23.4375rem) {
+  .calculator__inner {
+    border-radius: 1.5625rem;
+  }
+  .bill__items {
+    gap: 24px;
+  }
+  .amount__results {
+    margin-bottom: 1rem;
+  }
+  .amount__value {
+    font: var(--tx-pr-1);
+  }
+}
+@media (min-width: 48rem) {
+  .calculator__inner {
+    padding: 2rem;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: row;
+            flex-direction: row;
+  }
+  .calculator__bill {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 1 23.6875rem;
+            flex: 0 1 23.6875rem;
+  }
+  .calculator__amount {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 1 25.8125rem;
+            flex: 0 1 25.8125rem;
+  }
+  .bill__items {
+    gap: 2.5rem;
+  }
+  .amount__results {
+    margin-bottom: 8rem;
+  }
+}
+@media (max-width: 47.9988rem) {
+  .calculator__container {
+    padding-inline: clamp(0rem, -4.771rem + 20.36vw, 5rem);
+  }
+  .calculator__inner {
+    padding-inline: clamp(1.5rem, -1.84rem + 14.25vw, 5rem);
+    padding-block: clamp(2rem, 1.046rem + 4.07vw, 3rem);
+  }
+}
+@media (max-width: 23.4363rem) {
+  .amount__value {
+    font: var(--tx-pr-2);
+  }
+}

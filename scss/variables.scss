@@ -1,0 +1,57 @@
+:root {
+	/* === Colors === */
+	--white-color: #fff;
+	--black-color: #000;
+	--grey-600-color: #3d6666;
+	--grey-550-color: #547878;
+	--grey-500-color: #5e7a7d;
+	--grey-400-color: #7f9d9f;
+	--grey-300-color: #9ebbbd;
+	--grey-200-color: #c5e4e7;
+	--grey-50-color: #f3f9fa;
+	--green-900-color: #00474b;
+	--green-800-color: #085c61;
+	--green-750-color: #0d686d;
+	--green-400-color: #26c2ae;
+	--green-200-color: #9fe8df;
+	--orange-400-color: #e17052;
+
+	/* === Typography === */
+
+	/*font-family*/
+	--font-main: "Space Mono", monospace;
+
+	/*font-weight*/
+	--fw-bold: 700;
+
+	/*font-size*/
+	--fz-48: 3rem;
+	--fz-32: 2rem;
+	--fz-24: 1.5rem;
+	--fz-20: 1.25rem;
+	--fz-16: 1rem;
+	--fz-13: 0.8125rem;
+
+	/*line-height*/
+	--lh-71: 1.47916667; /* 71/48 */
+	--lh-47: 1.46875; /* 47/32 */
+	--lh-36: 1.5; /* 36/24 */
+	--lh-30: 1.5; /* 30/20 */
+	--lh-24: 1.5; /* 24/16 */
+	--lh-19: 1.46153846; /* 19/13 */
+
+	/*letter-spacing for text-precets(tx-pr)*/
+	--ls-tx-pr-1: -0.0625rem;
+	--ls-tx-pr-2: -0.0419rem;
+
+	/*text-presets(tx-pr)*/
+	--tx-pr-1: var(--fw-bold) var(--fz-48) / var(--lh-71) var(--font-main);
+	--tx-pr-2: var(--fw-bold) var(--fz-32) / var(--lh-47) var(--font-main);
+	--tx-pr-3: var(--fw-bold) var(--fz-24) / var(--lh-36) var(--font-main);
+	--tx-pr-4: var(--fw-bold) var(--fz-20) / var(--lh-30) var(--font-main);
+	--tx-pr-5: var(--fw-bold) var(--fz-16) / var(--lh-24) var(--font-main);
+	--tx-pr-6: var(--fw-bold) var(--fz-13) / var(--lh-19) var(--font-main);
+
+	/* === Transition === */
+	--transition: all 0.4s ease;
+}
